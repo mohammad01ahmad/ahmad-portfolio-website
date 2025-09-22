@@ -32,7 +32,7 @@ const Contact = () => {
                 </div>
                 <div>
                   <div className="font-semibold">Email</div>
-                  <div className="text-gray-600">ahmad@example.com</div>
+                  <div className="text-gray-600">mohammad01ahmad@gmail.com</div>
                 </div>
               </div>
               
@@ -42,7 +42,7 @@ const Contact = () => {
                 </div>
                 <div>
                   <div className="font-semibold">Location</div>
-                  <div className="text-gray-600">Your City, Country</div>
+                  <div className="text-gray-600">UAE</div>
                 </div>
               </div>
               
@@ -52,7 +52,7 @@ const Contact = () => {
                 </div>
                 <div>
                   <div className="font-semibold">Phone</div>
-                  <div className="text-gray-600">+1 (555) 123-4567</div>
+                  <div className="text-gray-600">+971 58 512 4841</div>
                 </div>
               </div>
             </div>
